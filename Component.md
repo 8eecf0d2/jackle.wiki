@@ -34,11 +34,11 @@ export module Jackle {
 }
 ```
 
-### `selector`
+#### `selector`
 
 The selector property should be a reference to an element on the DOM which is accessible via the `document.querySelector(selector)` method.
 
-### `template`
+#### `template`
 
 The `template` property will be called **every** time the state changes, the `template` property can be `async` and will be given three arguments, `state`, `html` and `controller`.
 
@@ -48,7 +48,7 @@ The `html` argument is a `hyperhtml.BoundTemplateFunction<HTMLElement>` tagged t
 
 The `controller` argument will only be provided if there was a `controller` defined for the component.
 
-### `controller`
+#### `controller`
 
 The `controller` property will also be called **every** time the state changes and accepts a single `state` argument, it _should_ return a keyed object.
 
