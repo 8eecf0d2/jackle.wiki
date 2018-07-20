@@ -18,15 +18,17 @@ The Parser interface and it's types are available under the `Jagwah.parser` name
 
 ```ts
 
-export module parser {
-  export type input = any;
-  export type output = any;
-  export type func = (data: Jackle.parser.input) => Jackle.parser.output;
-}
-
-export interface parser {
-  name: string;
-  parser: Jackle.parser.func;
+export module Jackle {
+  ...
+  export module parser {
+    export type input = any;
+    export type output = any;
+    export type func = (data: Jackle.parser.input) => Jackle.parser.output;
+  }
+  export interface parser {
+    name: string;
+    parser: Jackle.parser.func;
+  }
 }
 ```
 
