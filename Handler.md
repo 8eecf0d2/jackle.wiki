@@ -31,7 +31,7 @@ export module Jackle {
 }
 ```
 
-### Example
+## Example
 
 The example below receives the current application `state` and the returned value from a Parser with the name `update:temp`, and returns a modified state.
 
