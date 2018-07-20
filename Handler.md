@@ -22,7 +22,7 @@ The Handler interface and it's types are available under the `Jagwah.handler` na
 export module Jackle {
   ...
   export module handler {
-    export type func = (state: Jackle.state, data: Jackle.parser.output) => Jackle.state;
+    export type func = (state: Jackle.state, data: Jackle.parser.output) => Promise<Jackle.state>;
   }
   export interface handler {
     name: string;
