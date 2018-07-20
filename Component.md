@@ -52,7 +52,7 @@ The `controller` argument will only be provided if there was a `controller` defi
 
 The `controller` property will also be called **every** time the state changes and accepts a single `state` argument, it _should_ return a keyed object.
 
-### Example
+## Example
 
 The example below will find an element matching `#form` and then output the tagged template literal result to that element.
 
